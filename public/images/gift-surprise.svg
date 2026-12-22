@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260">
+  <defs>
+    <linearGradient id="giftBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff0f6"/>
+      <stop offset="50%" stop-color="#f5eaff"/>
+      <stop offset="100%" stop-color="#fff4df"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#ffe7a3" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#ffe7a3" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="420" height="260" rx="22" fill="url(#giftBg)"/>
+  <circle cx="210" cy="122" r="105" fill="url(#glow)"/>
+  <path d="M210 92 C210 62 162 52 162 90 C162 122 210 144 210 160 C210 144 258 122 258 90 C258 52 210 62 210 92 Z" fill="#f77cae"/>
+  <path d="M188 86 Q192 74 202 74" fill="none" stroke="#ffd2e6" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#f5bf50">
+    <path d="M116 74 L120 86 L132 90 L120 94 L116 106 L112 94 L100 90 L112 86 Z"/>
+    <path d="M308 102 L311 111 L320 114 L311 117 L308 126 L305 117 L296 114 L305 111 Z"/>
+    <circle cx="144" cy="158" r="4"/><circle cx="276" cy="70" r="4.5"/><circle cx="288" cy="166" r="3.5"/>
+  </g>
+  <text x="210" y="205" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#7c4f61">GIFT IMAGE PLACEHOLDER</text>
+  <text x="210" y="227" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#9e7283">Replace public/images/gift-surprise.svg anytime</text>
+</svg>
